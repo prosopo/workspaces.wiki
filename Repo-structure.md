@@ -12,3 +12,5 @@ Our software is broken down into the following repos:
 * [cli](https://github.com/prosopo-io/cli): command line system for building and deploying 
 * [integration](https://github.com/prosopo-io/integration): all-in-one mix of all prosopo software for an end-to-end CAPTCHA implementation.
 * [dapp-example](https://github.com/prosopo-io/dapp-example): example of how to call the Prosopo smart contract (held in `protocol`) from another smart contract.
+
+Each repo comes with a README describing how to get started. `env` files are provided to manage various configurations, though store no secrets; these should be used as a template starting point to setup your environment.
